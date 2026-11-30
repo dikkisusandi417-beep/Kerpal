@@ -1,0 +1,351 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Cek Kasir W266</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: satu kolom sempit; angka cash di atas, lalu pemilih struk, struk, dan barcode di bawahnya */
+:root{
+  --bg:#f4f6f6; --panel:#ffffff; --ink:#17262c; --muted:#62757c; --line:#dbe3e5; --accent:#0b7a75; --accent-soft:#e0f1ef;
+  --paper:#fdfdfd; --paper-ink:#1d1d1b;
+  --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; --display:'Space Grotesk','Plus Jakarta Sans',system-ui,-apple-system,sans-serif; --mono:'Courier New',Courier,ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1b20; --panel:#16272e; --ink:#e7f0f2; --muted:#98abb2; --line:#28414b; --accent:#4fc4bc; --accent-soft:#12403d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1b20; --panel:#16272e; --ink:#e7f0f2; --muted:#98abb2; --line:#28414b; --accent:#4fc4bc; --accent-soft:#12403d; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.45;
+  padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:460px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+h1{font-size:24px;margin:0;font-weight:700;font-family:var(--display);letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+h1 #ttl{background:linear-gradient(90deg,var(--accent),#2f6fe4 85%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+h1 .em{font-size:26px;line-height:1}
+.muted{color:var(--muted);font-size:13px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row>*{min-width:0}
+button,select,input[type=search]{font:inherit;font-size:14px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 12px;max-width:100%}
+button{cursor:pointer;font-weight:600;transition:transform .12s,box-shadow .12s,border-color .12s} button:hover:not(:disabled),.file:hover{border-color:var(--accent);box-shadow:0 2px 8px rgba(0,0,0,.12);transform:translateY(-1px)} button:active:not(:disabled){transform:translateY(0)} button:disabled{opacity:.4;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,.file:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.file{cursor:pointer;display:inline-block;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:9px 12px;font-size:14px;font-weight:600;transition:transform .12s,box-shadow .12s,border-color .12s}
+.file input{display:none}
+.cash{background:linear-gradient(135deg,var(--accent-soft),var(--panel));border:1px solid var(--accent);border-radius:16px;padding:16px 18px;box-shadow:0 6px 18px rgba(11,122,117,.15)}
+.cash .v{font-family:var(--display);font-size:36px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.2;margin:2px 0}
+.cash .k{color:var(--muted);font-size:13px;font-weight:500}
+.grow{flex:1 1 140px}
+.shifts{display:flex;flex-direction:column;gap:6px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--accent)}
+.sf{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:13px;font-weight:500}
+.sf .pill{display:inline-flex;align-items:center;gap:5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--accent);color:var(--ink)}
+.sf .pill.s1{border-color:#d4570f} .sf .pill.s2{border-color:#2f6fe4} .sf .pill.s3{border-color:#8a4fe0}
+.sf .sm{color:var(--muted)}
+select.grow,input.grow{width:100%}
+.err{color:#b3261e;margin:0;font-size:13px}
+.paper{background:var(--paper);color:var(--paper-ink);font-family:var(--mono);font-size:13px;line-height:1.28;align-self:center;
+  width:calc(40ch + 36px);max-width:100%;padding:20px 18px 26px;box-shadow:0 1px 3px rgba(0,0,0,.25),0 6px 18px rgba(0,0,0,.12);overflow-x:auto;
+  -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 6px) no-repeat,radial-gradient(circle at 5px 0,transparent 4px,#000 4.5px) bottom/10px 6px repeat-x;
+          mask:linear-gradient(#000,#000) top/100% calc(100% - 6px) no-repeat,radial-gradient(circle at 5px 0,transparent 4px,#000 4.5px) bottom/10px 6px repeat-x}
+.paper pre{margin:0;font:inherit;white-space:pre;width:40ch}
+.paper .b{font-weight:700} 
+.line{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums}
+.line b{font-weight:600}
+.bcs{display:flex;flex-direction:column;gap:18px}
+.bc{--tk:var(--accent);position:relative;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 6px 16px rgba(0,0,0,.08)}
+.bc::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--tk)}
+.bc.pamp{--tk:#d4570f} .bc.hp{--tk:#2f6fe4} .bc.ponta{--tk:#8a4fe0}
+.bc .hd{padding:14px 16px 14px 22px}
+.bc .lb{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--tk)}
+.bc h3{margin:3px 0 0;font-family:var(--display);font-size:28px;font-weight:700;letter-spacing:-.01em;line-height:1.15;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.bc .m{color:var(--muted);font-size:13px;margin-top:4px}
+.bc .cut{position:relative;border-top:2px dashed var(--line)}
+.bc .cut::before,.bc .cut::after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+.bc .cut::before{left:-11px} .bc .cut::after{right:-11px}
+.bc .img{background:#fff;margin:16px 16px 0 22px;border-radius:8px;padding:12px 8px;display:flex;justify-content:center;overflow-x:auto;border:1px solid #e6e6e6}
+.bc svg{display:block;width:100%;max-width:360px;height:78px}
+.bc .t{font-family:var(--mono);text-align:center;font-size:15px;letter-spacing:.16em;font-weight:700;padding:10px 12px 0 22px}
+.bc .pad{height:14px}
+.empty{padding:20px;text-align:center;color:var(--muted)}
+</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<div class="wrap">
+  <div class="row" style="justify-content:space-between">
+    <h1><span class="em">🧾</span><span id="ttl">Cek Kasir</span></h1>
+    <div class="row">
+      <label class="file"><input type="file" id="file" accept=".zip,.db,.sqlite" multiple>📂 Pilih file</label>
+    </div>
+  </div>
+  <div class="muted" id="srcinfo"></div>
+  <p class="err" id="err" hidden></p>
+
+  <div class="row">
+    <select id="fstore" class="grow" aria-label="Toko" hidden></select>
+    <select id="fdate" class="grow" aria-label="Tanggal"></select>
+    <select id="fuser" class="grow" aria-label="Kasir"></select>
+  </div>
+
+  <div class="cash" id="cash"></div>
+
+  <div class="row">
+    <input type="search" id="q" class="grow" placeholder="🔍 Cari struk, kode, atau no. HP" aria-label="Cari">
+    <select id="mode" aria-label="Filter"><option value="all">🧾 Semua struk</option><option value="vc">🎟️ Semua voucher</option><option value="vmin">🛒 Voucher min belanja</option><option value="pamp">🍼 Voucher popok min 100rb</option></select>
+  </div>
+  <div class="row">
+    <select id="fnom" class="grow" aria-label="Nominal voucher"><option value="">💰 Semua nominal voucher</option></select>
+  </div>
+  <div class="muted" id="finfo" hidden></div>
+  <div class="row">
+    <button id="prev" type="button" aria-label="Sebelumnya">←</button>
+    <select id="sel" class="grow" aria-label="Pilih struk"></select>
+    <button id="next" type="button" aria-label="Berikutnya">→</button>
+  </div>
+
+  <div id="stage" class="wrap" style="gap:14px"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-asm.js"></script>
+<script>
+const C128=["212222","222122","222221","121223","121322","131222","122213","122312","132212","221213","221312","231212","112232","122132","122231","113222","123122","123221","223211","221132","221231","213212","223112","312131","311222","321122","321221","312212","322112","322211","212123","212321","232121","111323","131123","131321","112313","132113","132311","211313","231113","231311","112133","112331","132131","113123","113321","133121","313121","211331","231131","213113","213311","213131","311123","311321","331121","312113","312311","332111","314111","221411","431111","111224","111422","121124","121421","141122","141221","112214","112412","122114","122411","142112","142211","241211","221114","413111","241112","134111","111242","121142","121241","114212","124112","124211","411212","421112","421211","212141","214121","412121","111143","111341","131141","114113","114311","411113","411311","113141","114131","311141","411131","211412","211214","211232","2331112"];
+const $ = s => document.querySelector(s);
+const num = n => Math.round(n).toLocaleString('id-ID');
+const rp = n => 'Rp ' + num(n);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dkey = d => d.slice(6) + d.slice(3,5) + d.slice(0,2);
+const POPOK = /pampers|mamy ?poko|goo\.?n|merries|sweety|baby happy|fitti|pokana|happy nappy|makuku|popok/i;
+let DATA = null, list = [], idx = 0;
+
+function barcodeSvg(text){
+  const vals=[104]; let sum=104;
+  [...text].forEach((ch,i)=>{const v=ch.charCodeAt(0)-32; vals.push(v); sum+=v*(i+1);});
+  vals.push(sum%103,106);
+  const bits = vals.map(v=>C128[v]).join('');
+  let x=10, rects='', bar=true;
+  for(const w of bits){ const n=+w; if(bar) rects += `<rect x="${x}" y="0" width="${n}" height="60" fill="#000"/>`; x+=n; bar=!bar; }
+  const W = x+10;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} 60" preserveAspectRatio="none" width="${W*1.7}" height="60" role="img" aria-label="Barcode ${esc(text)}"><rect width="${W}" height="60" fill="#fff"/>${rects}</svg>`;
+}
+const bcBlock = (kind, label, title, meta, code, showCode=true) => `<div class="bc ${kind}"><div class="hd"><div class="lb">${esc(label)}</div><h3>${esc(title)}</h3>${meta?`<div class="m">${esc(meta)}</div>`:''}</div><div class="cut"></div><div class="img">${barcodeSvg(code)}</div>${showCode?`<div class="t">${esc(code)}</div>`:''}<div class="pad"></div></div>`;
+
+const toInt = s => parseInt(String(s).replace(/\./g,''),10);
+function markBlocks(lines){
+  const out = []; let start = 0;
+  const flush = end => {
+    const t = lines.slice(start,end).join(' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
+    let m;
+    if(m = t.match(/Voucher Rp\s*([\d.]+)\s+belanja min Rp\s*([\d.]+).*?\((\w+)\)\s*gnkan sblm\s+(\d{1,2}\s+[A-Za-z]+\s+\d{2,4})/))
+      out.push({kind:'vmin',amt:toInt(m[1]),from:start,to:end,code:m[3],label:'🎟️ Voucher min belanja',title:'Rp '+num(toInt(m[1])),meta:'🛒 Min. belanja Rp '+num(toInt(m[2]))+' · ⏳ s/d '+m[4]});
+    else if((m = t.match(/EXTRA Potongan Rp\s*([\d.]+)\s+(.*?)\s*min Rp\s*([\d.]+)\s*dg kode\s*\((\w+)\)\s*s\/d\s+(\d{1,2}\s+[A-Za-z]+\s+\d{2,4})/)) && POPOK.test(m[2]))
+      out.push({kind:'pamp',amt:toInt(m[1]),from:start,to:end,code:m[4],label:'🍼 Voucher popok min 100rb',title:'Rp '+num(toInt(m[1])),meta:'🛒 Min. belanja Rp '+num(toInt(m[3]))+' · ⏳ s/d '+m[5]});
+    start = end;
+  };
+  lines.forEach((l,i) => { if(/^-{20,}\s*$/.test(l)) flush(i+1); });
+  flush(lines.length);
+  return out;
+}
+
+// Shift ditentukan dari jam masuk kasir (transaksi pertamanya hari itu):
+// 07:00-14:59 = Shift 1 (Pagi), 15:00-21:59 = Shift 2, 22:00-06:59 = Shift 3
+function shiftOf(t){
+  const h = parseInt(String(t).slice(0,2),10);
+  if(h>=7 && h<15)  return {n:1, e:'🌅', name:'Shift 1 · Pagi'};
+  if(h>=15 && h<22) return {n:2, e:'🌇', name:'Shift 2'};
+  return {n:3, e:'🌙', name:'Shift 3'};
+}
+const stOf = n => ((String(n||'').match(/(?:^|[^A-Za-z0-9])([A-Z]\d{3})(?=[_\W]|$)/) || [])[1]) || '';
+const tmin = t => { const p = String(t).split(':'); return (+p[0])*60 + (+p[1]) + (+(p[2]||0))/60; };
+// Segmen shift per kasir per tanggal, urut sesuai urutan login di POS.
+// Login berurutan dengan shift yang sama digabung (login ulang), shift berbeda jadi segmen baru.
+function segsOf(st,date,user){
+  const lg = DATA.logins[st+'|'+date+'|'+user];
+  let times = lg && lg.length ? lg : null, src = 'login';
+  if(!times){
+    let m = null; DATA.sales.forEach(x => { if(x.st===st && x.d===date && x.u===user && (m===null || x.t<m)) m = x.t; });
+    times = m===null ? [] : [m]; src = 'tx';
+  }
+  const segs = [];
+  times.forEach(t => {
+    const sh = shiftOf(t), last = segs[segs.length-1];
+    if(last && last.sh.n===sh.n) last.re.push(t); else segs.push({sh, t, re:[], src});
+  });
+  const o0 = times.length ? tmin(times[0]) : 0;
+  segs.forEach(g => g.off = (tmin(g.t) - o0 + 1440) % 1440);
+  segs.o0 = o0;
+  return segs;
+}
+function segIndex(segs, t){
+  const off = (tmin(t) - segs.o0 + 1440) % 1440; let k = 0;
+  segs.forEach((g,i) => { if(g.off <= off) k = i; });
+  return k;
+}
+function shiftHtml(rows){
+  const seen = new Map();
+  rows.forEach(s => { const k = s.st+'|'+s.d+'|'+s.u; if(!seen.has(k)) seen.set(k,{st:s.st,d:s.d,u:s.u,rows:[]}); seen.get(k).rows.push(s); });
+  const items = [...seen.values()].sort((a,b) => a.st.localeCompare(b.st) || dkey(a.d).localeCompare(dkey(b.d)) || a.u.localeCompare(b.u));
+  const multiDate = new Set(items.map(x => x.d)).size > 1, multiStore = new Set(items.map(x => x.st)).size > 1;
+  let out = '', n = 0, est = false, total = 0;
+  items.forEach(x => {
+    const segs = segsOf(x.st,x.d,x.u);
+    const cnt = segs.map(() => ({n:0, c:0}));
+    if(segs.length) x.rows.forEach(s => { const k = segIndex(segs, s.t); cnt[k].n++; cnt[k].c += s.cash - s.ch; });
+    segs.forEach((g,i) => {
+      total++; if(n>=8) return; n++;
+      if(g.src==='tx') est = true;
+      const re = g.re.length ? ' · 🔁 login ulang ' + g.re.map(v => esc(v.slice(0,5))).join(', ') : '';
+      out += `<div class="sf"><span class="pill s${g.sh.n}">${g.sh.e} ${g.sh.name}</span><span class="sm">${multiStore&&x.st?'🏪 '+esc(x.st)+' · ':''}👤 ${esc(x.u)} · 🕐 masuk ${esc(g.t.slice(0,5))}${g.src==='tx'?'*':''}${multiDate?' · 📅 '+esc(x.d):''}${re}</span></div>`
+        + `<div class="sf sm" style="padding-left:4px">🧾 ${cnt[i].n} struk · 💵 ${rp(cnt[i].c)}</div>`;
+    });
+  });
+  if(total>n) out += `<div class="sf sm">… dan ${total-n} shift lainnya</div>`;
+  if(est) out += `<div class="sf sm">* perkiraan dari transaksi pertama (data login POS tidak ada di file ini)</div>`;
+  return out ? `<div class="shifts">${out}</div>` : '';
+}
+function showErr(m){ const e=$('#err'); e.textContent=m; e.hidden=!m; }
+function setData(d){
+  const st0 = stOf(d.src);
+  const seen = new Set(), sales = [];
+  d.sales.forEach(r => {
+    const o = Array.isArray(r) ? {d:r[0],u:r[1],f:r[2],t:r[3],tot:r[4],sp:r[5],pd:r[6],cash:r[7],card:r[8],w:r[9],v:r[10],ch:r[11],rc:r[12],ph:r[13],cu:r[14]||''} : {...r};
+    if(o.st===undefined) o.st = st0;
+    const k = o.st+'|'+o.d+'|'+o.f; if(seen.has(k)) return; seen.add(k); sales.push(o);
+  });
+  const byKey = {};
+  d.rcpt.forEach(r => { const o = Array.isArray(r) ? {d:r[0],u:r[1],b:r[2],tx:r[3]} : r; const st = o.st===undefined ? st0 : o.st; byKey[st+'|'+o.d+'|'+String(o.b).slice(-4)] = o; });
+  sales.forEach(s => {
+    const r = byKey[s.st+'|'+s.d+'|'+s.f.slice(-4)];
+    s.lines = r ? r.tx.split('|') : null;
+    s.vc = s.lines ? markBlocks(s.lines) : [];
+    s.hay = (s.f+' '+s.ph+' '+s.cu+' '+(s.lines?s.lines.join(' '):'')).toLowerCase();
+  });
+  const logins = {}, lseen = new Set();
+  (d.logins||[]).forEach(l => {
+    const o = Array.isArray(l) ? {d:l[0],u:l[1],t:l[2]} : l, st = o.st===undefined ? st0 : o.st;
+    const key = st+'|'+o.d+'|'+String(o.u), dk = key+'|'+o.t;
+    if(lseen.has(dk)) return; lseen.add(dk);
+    (logins[key] = logins[key] || []).push(o.t);
+  });
+  DATA = {sales, logins};
+  const stores = [...new Set(sales.map(s => s.st).filter(Boolean))].sort();
+  $('#fstore').innerHTML = '<option value="">🏪 Semua toko</option>' + stores.map(x => `<option value="${esc(x)}">🏪 ${esc(x)}</option>`).join('');
+  $('#fstore').value = ''; $('#fstore').hidden = stores.length < 2;
+  const dates = [...new Set(sales.map(s => s.d))].sort((a,b) => dkey(a).localeCompare(dkey(b)));
+  $('#fdate').innerHTML = dates.map(x => `<option value="${x}">📅 ${x}</option>`).join('') + '<option value="">📅 Semua tanggal</option>';
+  $('#fdate').value = dates[dates.length-1] || '';
+  const ttl = 'Cek Kasir' + (stores.length ? ' ' + stores.join(' + ') : '');
+  $('#ttl').textContent = ttl; document.title = '🧾 ' + ttl;
+  $('#srcinfo').innerHTML = (stores.length ? '<b style="color:var(--ink)">🏪 Toko ' + esc(stores.join(', ')) + '</b> · ' : '') + '🧾 ' + sales.length + ' struk'
+    + (d.files > 1 ? ' · 📦 ' + d.files + ' file' : '')
+    + '<div style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + (d.files > 1 ? '' : '📦 ') + esc(d.src) + '</div>';
+  $('#fnom').value = '';
+  fillUsers(); update();
+}
+function fillUsers(){
+  const d = $('#fdate').value, st = $('#fstore').value;
+  const pairs = new Map();
+  DATA.sales.forEach(s => { if((!d||s.d===d) && (!st||s.st===st) && !pairs.has(s.u)) pairs.set(s.u, s.st); });
+  $('#fuser').innerHTML = '<option value="">👥 Semua kasir</option>' + [...pairs].map(([u,s0]) => { const sg = d ? segsOf(s0,d,u) : []; return `<option value="${u}">👤 ${u}${sg.length ? ' · '+sg.map(g => g.sh.e+' Shift '+g.sh.n).join(' → ') : ''}</option>`; }).join('');
+}
+const scoped = () => { const d=$('#fdate').value, u=$('#fuser').value, st=$('#fstore').value; return DATA.sales.filter(s => (!d||s.d===d) && (!u||s.u===u) && (!st||s.st===st)); };
+
+function update(){
+  const rows = scoped();
+  let cash=0, ch=0, n=0; rows.forEach(s => { cash+=s.cash; ch+=s.ch; if(s.cash>0) n++; });
+  $('#cash').innerHTML = `<div class="k">💵 Cash bersih</div><div class="v">${rp(cash-ch)}</div><div class="k">🧾 ${rows.length} struk · 💰 ${n} tunai</div>${shiftHtml(rows)}`;
+  const mode = $('#mode').value, q = $('#q').value.trim().toLowerCase();
+  const kindOk = b => mode==='all' || mode==='vc' || b.kind===mode;
+  // pilihan nominal voucher: dari struk pada tanggal/kasir/toko terpilih, sesuai jenis voucher yang dipilih
+  const cnt = new Map();
+  rows.forEach(s => { const a = new Set(); s.vc.forEach(b => { if(kindOk(b)) a.add(b.amt); }); a.forEach(v => cnt.set(v,(cnt.get(v)||0)+1)); });
+  const prev = $('#fnom').value, amts = [...cnt.keys()].sort((a,b) => a-b);
+  $('#fnom').innerHTML = '<option value="">💰 Semua nominal voucher</option>' + amts.map(v => `<option value="${v}">💰 ${rp(v)} · ${cnt.get(v)} struk</option>`).join('');
+  $('#fnom').value = cnt.has(+prev) ? prev : '';
+  const nom = +$('#fnom').value;
+  list = rows.filter(s => (mode==='all' || (mode==='vc' ? s.vc.length : s.vc.some(b => b.kind===mode))) && (!nom || s.vc.some(b => b.amt===nom && kindOk(b))) && (!q || s.hay.includes(q)));
+  const fi = $('#finfo');
+  if(mode!=='all' || nom || q){
+    let vn = 0; if(nom) list.forEach(s => s.vc.forEach(b => { if(b.amt===nom && kindOk(b)) vn++; }));
+    fi.textContent = '🔎 ' + list.length + ' dari ' + rows.length + ' struk cocok' + (nom ? ' · 🎟️ ' + vn + ' voucher ' + rp(nom) : '');
+    fi.hidden = false;
+  } else { fi.textContent = ''; fi.hidden = true; }
+  $('#sel').innerHTML = list.map((s,i) => `<option value="${i}">${esc(s.f.slice(-4))} · ${esc(s.t)} · ${num(s.tot-s.sp-s.pd)}${s.vc.length?' · 🎟️ '+[...new Set(s.vc.map(b => num(b.amt)))].join('/'):''}</option>`).join('');
+  idx = 0; show();
+}
+function show(){
+  $('#sel').value = String(idx);
+  $('#prev').disabled = idx<=0; $('#next').disabled = idx>=list.length-1;
+  const st = $('#stage');
+  if(!list.length){ st.innerHTML = '<div class="empty">🔎 Tidak ada struk yang cocok.</div>'; return; }
+  const s = list[idx];
+  if(!s.lines){ st.innerHTML = `<div class="empty">🫥 Teks struk ${esc(s.f)} tidak ada di file ini.</div>`; return; }
+  const cls = new Array(s.lines.length).fill('');
+  s.vc.forEach(b => { for(let i=b.from;i<b.to;i++) cls[i]='v'; });
+  const html = s.lines.map((l,i) => {
+    const c = (cls[i] + (/<b2>/i.test(l)?' b':'')).trim(), t = esc(l.replace(/<[^>]+>/g,''));
+    return c ? `<span class="${c}">${t}</span>` : t;
+  }).join('\n');
+  let out = `<div class="paper"><pre>${html}</pre></div>`
+    + `<div class="line"><span>💵 Cash bersih struk ini</span><b>${rp(s.cash-s.ch)}</b></div>`;
+  if(s.vc.length){
+    const j = s.lines.join(' '), pm = j.match(/A-POIN ANDA\s+(\d+)/);
+    out += '<div class="bcs">'
+      + s.vc.map(b => bcBlock(b.kind, b.label, b.title, b.meta, b.code)).join('')
+      + (s.ph ? bcBlock('hp', '📱 Nomor HP', s.ph, '', s.ph, false) : '')
+      + (s.cu ? bcBlock('ponta', '⭐ Ponta', s.cu, pm ? '✨ Poin ' + num(+pm[1]) : '', s.cu, false) : '')
+      + '</div>';
+  }
+  st.innerHTML = out;
+}
+
+async function loadFiles(files){
+  showErr('');
+  files = [...files].sort((a,b) => a.name.localeCompare(b.name));
+  const info = $('#srcinfo'), prevInfo = info.innerHTML;
+  info.textContent = '⏳ Membaca ' + files.length + ' file…';
+  const errs = [], names = [], sales = [], rcpt = [], logins = [];
+  try{
+    if(typeof initSqlJs === 'undefined') throw new Error('pembaca database tidak termuat (butuh internet).');
+    const SQL = await initSqlJs();
+    for(const file of files){
+      try{
+        const buf = await file.arrayBuffer(), u8 = new Uint8Array(buf), dbs = [];
+        if(u8[0]===0x50 && u8[1]===0x4B){
+          if(typeof JSZip === 'undefined') throw new Error('pembaca zip tidak termuat.');
+          const z = await JSZip.loadAsync(buf);
+          const nm = Object.keys(z.files).filter(n => /\.(db|sqlite)$/i.test(n) && !z.files[n].dir).sort();
+          if(!nm.length) throw new Error('tidak ada file .db di dalam zip.');
+          for(const n of nm) dbs.push({name:n, u8: await z.files[n].async('uint8array')});
+        } else dbs.push({name:file.name, u8});
+        for(const x of dbs){
+          const db = new SQL.Database(x.u8);
+          try{
+            const all = sql => { const r = db.exec(sql); return r.length ? r[0].values : []; };
+            let st = stOf(x.name) || stOf(file.name);
+            if(!st){ try{ st = String((all("select store_id from tx_tsale limit 1")[0]||[''])[0] || ''); }catch(e){} }
+            all("select date_tx,user_id,faktur,time_tx,total_faktur,special,promo_disc,cash,card,wallet,voucher,change_pay,round_c,phone,cust_id from tx_tsale")
+              .forEach(r => sales.push({st,d:r[0],u:r[1],f:r[2],t:r[3],tot:+r[4],sp:+r[5],pd:+r[6],cash:+r[7],card:+r[8],w:+r[9],v:+r[10],ch:+r[11],rc:+r[12],ph:r[13]||'',cu:r[14]||''}));
+            const sec = v => { v = v||''; return v.endsWith('|') ? v.slice(0,-1) : v; };
+            all("select date_tx,user_id,bill_no,header,body1,body2,body3,addtl1,addtl2,addtl3,footer from log_receipt_prn")
+              .forEach(r => rcpt.push({st,d:r[0],u:r[1],b:String(r[2]),tx:r.slice(3).map(sec).filter(v => v!=='').join('|')}));
+            try{ all("select date_login,user_id,time_login from log_login_pos order by rowid").forEach(r => logins.push({st,d:r[0],u:String(r[1]),t:r[2]})); }catch(e){}
+            names.push(x.name);
+          } finally { db.close(); }
+        }
+      }catch(e){ errs.push(file.name + ': ' + e.message); }
+    }
+  }catch(e){ errs.push(e.message); }
+  if(!names.length){ info.innerHTML = prevInfo; showErr('⚠️ Gagal membaca file: ' + errs.join(' | ')); return; }
+  setData({src:names.join(', '), files:names.length, sales, rcpt, logins});
+  if(errs.length) showErr('⚠️ Sebagian file gagal dibaca: ' + errs.join(' | '));
+}
+$('#fdate').addEventListener('change', () => { fillUsers(); update(); });
+$('#fstore').addEventListener('change', () => { fillUsers(); update(); });
+$('#fnom').addEventListener('change', update);
+$('#fuser').addEventListener('change', update);
+$('#mode').addEventListener('change', update);
+$('#q').addEventListener('input', update);
+$('#sel').addEventListener('change', e => { idx = +e.target.value; show(); });
+$('#prev').addEventListener('click', () => { if(idx>0){ idx--; show(); } });
+$('#next').addEventListener('click', () => { if(idx<list.length-1){ idx++; show(); } });
+$('#file').addEventListener('change', e => { const fs = [...e.target.files]; if(fs.length) loadFiles(fs).finally(() => { e.target.value = ''; }); });
+$('#stage').innerHTML = '<div class="empty">📂 Pilih file zip/db kasir untuk mulai.</div>';
+</script>
+
+</body></html>
